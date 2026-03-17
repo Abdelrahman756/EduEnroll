@@ -1,0 +1,40 @@
+2026-03-15 15:04:55.753 +02:00 [INF] Executed DbCommand (91ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-03-15 15:04:56.455 +02:00 [INF] Executed DbCommand (129ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-03-15 15:04:56.952 +02:00 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-03-15 15:04:57.019 +02:00 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-03-15 15:04:57.992 +02:00 [INF] Executed DbCommand (815ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-03-15 15:04:58.212 +02:00 [INF] No migrations were applied. The database is already up to date.
+2026-03-15 15:04:58.658 +02:00 [INF] Database connected and migrated successfully! ✅
+2026-03-15 15:05:00.064 +02:00 [INF] Starting EduEnroll API... 🚀
+2026-03-15 15:05:01.187 +02:00 [INF] User profile is available. Using 'C:\Users\dell\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-15 15:05:06.624 +02:00 [INF] Now listening on: https://localhost:7077
+2026-03-15 15:05:06.881 +02:00 [INF] Now listening on: http://localhost:5297
+2026-03-15 15:05:07.777 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-15 15:05:07.865 +02:00 [INF] Hosting environment: Development
+2026-03-15 15:05:08.174 +02:00 [INF] Content root path: C:\Users\dell\source\repos\EduEnroll\EduEnroll.API
+2026-03-15 15:05:16.303 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7077/swagger - null null
+2026-03-15 15:05:18.853 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7077/swagger - 301 0 null 2580.0082ms
+2026-03-15 15:05:19.954 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7077/swagger/index.html - null null
+2026-03-15 15:05:24.119 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7077/swagger/index.html - 200 null text/html;charset=utf-8 4165.2454ms
+2026-03-15 15:05:24.362 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7077/swagger/swagger-ui.css - null null
+2026-03-15 15:05:24.364 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7077/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-15 15:05:24.365 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7077/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-15 15:05:24.367 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7077/swagger/swagger-ui-bundle.js - null null
+2026-03-15 15:05:24.452 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7077/_vs/browserLink - null null
+2026-03-15 15:05:24.798 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7077/_framework/aspnetcore-browser-refresh.js - 200 16511 application/javascript; charset=utf-8 435.2376ms
+2026-03-15 15:05:25.956 +02:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-03-15 15:05:25.255 +02:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-03-15 15:05:26.685 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7077/swagger/swagger-ui.css - 200 152034 text/css 2322.9988ms
+2026-03-15 15:05:26.741 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7077/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 2377.0357ms
+2026-03-15 15:05:27.493 +02:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-03-15 15:05:27.579 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7077/_vs/browserLink - 200 null text/javascript; charset=UTF-8 3126.5636ms
+2026-03-15 15:05:27.594 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7077/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 3226.3774ms
+2026-03-15 15:05:28.305 +02:00 [INF] Request starting HTTP/2 GET https://localhost:7077/swagger/v1/swagger.json - null null
+2026-03-15 15:05:29.172 +02:00 [INF] Request finished HTTP/2 GET https://localhost:7077/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 866.9028ms
